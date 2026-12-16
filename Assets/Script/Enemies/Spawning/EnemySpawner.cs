@@ -118,8 +118,8 @@ public class EnemySpawner : MonoBehaviour
             return;
         }
 
-        Enemy componenteInimigo =
-            novoInimigo.GetComponent<Enemy>();
+        HorizontalEnemy componenteInimigo =
+            novoInimigo.GetComponent<HorizontalEnemy>();
 
         if (componenteInimigo != null)
         {
@@ -135,8 +135,8 @@ public class EnemySpawner : MonoBehaviour
                 item.familia.prefab == null)
                 continue;
 
-            Enemy componenteHorizontal =
-                item.familia.prefab.GetComponent<Enemy>();
+            HorizontalEnemy componenteHorizontal =
+                item.familia.prefab.GetComponent<HorizontalEnemy>();
 
             if (componenteHorizontal == null)
                 continue;

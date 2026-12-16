@@ -1,7 +1,7 @@
 
 using UnityEngine;
 
-public class Enemy : MonoBehaviour
+public class HorizontalEnemy : MonoBehaviour
 {
     [Header("Atributo de movimentação")]
     [SerializeField] private StatDefinition atributoVelocidadeMovimento;
